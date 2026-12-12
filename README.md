@@ -16,9 +16,9 @@
   <img src="assets/fellomo-chat-1117.png" alt="Fellomo 7개 언어 실시간 채팅" width="185" />
 </p>
 
-- 24개 도메인 모듈 · 49개 엔티티 · 313개 마이그레이션 · 백엔드 Jest 534개 스펙 · 앱 665개 테스트
-- `Socket.IO` + `@socket.io/redis-adapter` pub/sub 커넥션 분리(`enableReadyCheck: false`)와 HTTP·WS 통합 JWT `kid` 검증 구현
-- 로컬 격리 환경 10만 건 부하 실측(피드 COUNT `592.7ms → 162.6ms`, BullMQ 대기 `5,622ms → 6ms`) 및 6개 스키마 DB 스냅샷 로컬 복원 검증
+- 24개 도메인 모듈 · 50개 엔티티 · 315개 마이그레이션 · 앱 62개 화면(7언어) · 관리자 웹 20페이지 · 백엔드 Jest 534 스펙 + 앱 665 테스트
+- `Socket.IO` + `@socket.io/redis-adapter` pub/sub 분리(`enableReadyCheck: false`), HTTP·WS JWT `kid` 통일, `rtIndex` 기반 Refresh Token Family Lua 원자화
+- 7개 언어 LLM 번역 3층위 출력언어 가드(`uz 20/20`)·`BigInt` 금액 무결성 검증·Redis Lua 예산/킬스위치(심사 30% 예약 풀), 10만 건 로컬 실측(`BullMQ 5,622ms → 6ms`) 및 6스키마 복원 점검
 
 <br />
 
