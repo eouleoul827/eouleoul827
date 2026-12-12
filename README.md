@@ -39,4 +39,4 @@
 
 - **Backend**: TypeScript, Node.js, NestJS, Python, FastAPI, PostgreSQL, Redis, Socket.IO, BullMQ
 - **Client**: React, React Native (Expo), TanStack Query
-- **Infra / Cert**: Docker, GitHub Actions, AWS (ECS, S3) · 정보처리기사(2026.09), 투자자산운용사(2024.06)
+- **Infra / Cert**: Docker, GitHub Actions, AWS (ECS, S3) · 정보처리기사(2026.09), 투자자산운용사(2024.06), 컴퓨터활용능력 1급(2022.09)
