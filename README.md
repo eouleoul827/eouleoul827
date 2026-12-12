@@ -7,7 +7,7 @@
 
 #### 프로젝트
 
-**1. Fellomo (펠로모)** — `1인 개발 · Private · 비공개 출시 준비(실사용자 0명)`  
+**1. Fellomo (펠로모)** — `1인 개발 · Private · 2027.02 배포 예정`  
 한국 대학 외국인 유학생이 자기 모국어로 글을 쓰고 읽는 7개 언어 자동번역 캠퍼스 커뮤니티(NestJS 11, React Native, PostgreSQL, Redis)입니다.
 
 <p>
