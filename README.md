@@ -1,6 +1,6 @@
 ### 임철건 (Cheolgun Lim)
 
-전주대학교 스마트미디어학과 (2027.02 졸업예정) · 백엔드 / 풀스택 / 모바일 앱 개발  
+전주대학교 스마트미디어학과 (2027.02 졸업예정) · 풀스택 · 모바일 앱 개발  
 2026년 8월부터 Fellomo(1인 개발)와 MoodWall(학부 연구생 팀)을 직접 설계·구현하고 있습니다.  
 포트폴리오: [eouleoul827.github.io](https://eouleoul827.github.io) · 이메일: shfurtjdrhd827@gmail.com
 
@@ -38,6 +38,7 @@
 
 #### 주요 사용 기술 및 자격
 
-- **Backend**: TypeScript, Node.js, NestJS, Python, FastAPI, PostgreSQL, Redis, Socket.IO, BullMQ
+- **Backend**: TypeScript, Node.js, NestJS, Python, FastAPI, WebSocket
 - **Client**: React, React Native (Expo), TanStack Query
-- **Infra / Cert**: Docker, GitHub Actions, AWS (ECS, S3) · 정보처리기사(2026.09), 투자자산운용사(2024.06), 컴퓨터활용능력 1급(2022.09)
+- **DB · Infra**: PostgreSQL, Redis, Docker, AWS, GitHub Actions
+- **Cert**: 정보처리기사(2026.09), 투자자산운용사(2024.06), 컴퓨터활용능력 1급(2022.09)
