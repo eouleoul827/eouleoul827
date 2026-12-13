@@ -18,7 +18,7 @@
 
 - 24개 도메인 모듈 · 50개 엔티티 · 315개 마이그레이션 · 앱 62개 화면(7언어) · 관리자 웹 20페이지 · 백엔드 Jest 534 스펙 + 앱 665 테스트
 - `Socket.IO` + `@socket.io/redis-adapter` pub/sub 분리(`enableReadyCheck: false`), HTTP·WS JWT `kid` 통일, `rtIndex` 기반 Refresh Token Family Lua 원자화
-- 7개 언어 LLM 번역 3층위 출력언어 가드(`uz 20/20`)·`BigInt` 금액 무결성 검증·Redis Lua 예산/킬스위치(심사 30% 예약 풀), 10만 건 로컬 실측(`BullMQ 5,622ms → 6ms`) 및 6스키마 복원 점검
+- 7개 언어 LLM 번역 3층위 출력언어 가드(`uz 20/20`)·비용 0원 로컬 추임새 사전·Redis Lua 예산/킬스위치(심사 30% 예약 풀), 국제교류과 현장 확인을 반영한 재학증명서 학교 인증 전환(`bf236eb`), 10만 건 로컬 실측(`BullMQ 5,622ms → 6ms`) 및 6스키마 복원 점검
 
 <br />
 
