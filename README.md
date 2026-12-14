@@ -19,7 +19,7 @@ React·React Native 클라이언트부터 NestJS·FastAPI 서버, PostgreSQL·Re
 - 24개 도메인 모듈 · 50개 엔티티 · 315개 마이그레이션 · 앱 62개 화면(7언어) · 관리자 웹 20페이지 · 백엔드 Jest 534 스펙 + 앱 665 테스트
 - 다단계 콘텐츠 모더레이션(0원 로컬 필터 → AI 텍스트·이미지 판정 → Dead Letter 복구), AI 신고 조사(운영자 최종 판단 분리), SSRF/프롬프트 인젝션/Turnstile/App Attest/FORCE RLS/Redis 멱등키/PG 크론 락 등 백엔드 방어 구축
 - `Socket.IO` + `@socket.io/redis-adapter` pub/sub 분리(`enableReadyCheck: false`), HTTP·WS JWT `kid` 통일, `rtIndex` 기반 Refresh Token Family Lua 원자화
-- 7개 언어 번역 출력 언어 가드(`uz 20/20`)·비용 0원 로컬 추임새 사전·Redis Lua 예산/킬스위치(검수 30% 예약 풀), 국제교류과 현장 확인을 반영한 재학증명서 학교 인증 전환, 10만 건 로컬 실측(`BullMQ 5,622ms → 6ms`) 및 6스키마 복원 점검
+- 7개 언어 번역 출력 언어 가드(`uz 20/20`)·비용 0원 로컬 추임새 사전·Redis Lua 예산/킬스위치(검수 30% 예약 풀), 국제교류과 담당자 직접 면담 후 재학증명서 학교 인증 전환, 10만 건 로컬 실측(`BullMQ 5,622ms → 6ms`) 및 6스키마 복원 점검
 
 <br />
 
@@ -32,8 +32,9 @@ React·React Native 클라이언트부터 NestJS·FastAPI 서버, PostgreSQL·Re
 </p>
 
 - 감정 분석 AI 모델과 3D 배경을 제외한 백엔드·DB·React 3앱 핵심·OpenAPI 계약 CI·LED 현장 배포 담당 (비머지 43/60 커밋, 추가 코드 95%)
+- 재학생 제한 vs 가벼운 참여 타협(무인증 + 5분 교체 서명 QR · 유효 10분 고정), 도서관 PC **Docker Compose** 서버화 + `.com` 없는 무료 고정 HTTPS(`Tailscale Funnel`), 비개발자 도서관 직원용 원클릭 실행기 구축
 - 합성 1만 건 기준 부분 인덱스 + ID Index Only Scan + 40행 PK 조회로 전광판 스냅샷 조회 `21.215ms → 1.494ms` (-93%)
-- 공개 송출(`/display`)·직원 진단(`/display/setup`) 분리, 완료 ACK 캐시, 슬라이딩 장치 인증, 백엔드 48 pytest · 프론트 16 Vitest · GitHub Actions CI 통과
+- 공개 송출(`/display`)·도서관 직원 설정(`/display/setup`) 분리, ViPlex 구형 Chromium 80 호환·2초 compositor 구름 끊김 개선, 백엔드 48 pytest · 프론트 16 Vitest · GitHub Actions CI 통과
 
 ---
 
