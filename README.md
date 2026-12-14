@@ -12,8 +12,9 @@ React·React Native 클라이언트부터 NestJS·FastAPI 서버, PostgreSQL·Re
 한국 대학 외국인 유학생이 자기 모국어로 글을 쓰고 읽는 7개 언어 자동번역 캠퍼스 커뮤니티(NestJS 11, React Native, PostgreSQL, Redis)입니다.
 
 <p>
-  <img src="assets/fellomo-home-1117.png" alt="Fellomo 홈 화면" width="185" />
-  <img src="assets/fellomo-chat-1117.png" alt="Fellomo 7개 언어 실시간 채팅" width="185" />
+  <img src="assets/fellomo-home-1117.png" alt="Fellomo 홈 화면" width="175" />
+  <img src="assets/fellomo-board-1117.png" alt="Fellomo 자유 게시판" width="175" />
+  <img src="assets/fellomo-chat-1117.png" alt="Fellomo 7개 언어 실시간 채팅" width="175" />
 </p>
 
 - 24개 도메인 모듈 · 50개 엔티티 · 315개 마이그레이션 · 앱 62개 화면(7언어) · 관리자 웹 20페이지 · 백엔드 Jest 534 스펙 + 앱 665 테스트
