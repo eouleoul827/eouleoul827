@@ -8,7 +8,7 @@ React·React Native 클라이언트부터 NestJS·FastAPI 서버, PostgreSQL·Re
 
 #### 프로젝트
 
-**1. Fellomo (펠로모)** — `1인 개발 · Private · 2026.08– (2027.02 배포 예정)`  
+**1. Fellomo (펠로모)** — `1인 개발 · 2026.08– (2027.02 배포 예정)` · [핵심 코드 발췌 (CI 통과) ↗](https://github.com/eouleoul827/fellomo-core-samples)  
 한국 대학 외국인 유학생이 자기 모국어로 글을 쓰고 읽는 7개 언어 자동번역 캠퍼스 커뮤니티(NestJS 11, React Native, PostgreSQL, Redis)입니다.
 
 <p>
